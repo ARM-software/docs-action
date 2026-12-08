@@ -1,0 +1,1 @@
+Update pnpm/action-setup to v6.1.1 for validation and publishing so the standalone installer includes the Brotli fix for CVE-2026-111497. The requested pnpm version remains 10.33.3.
